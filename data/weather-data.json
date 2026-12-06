@@ -1,57 +1,18 @@
 {
-  "lastUpdated": "2026-12-05T14:06:09.731Z",
+  "lastUpdated": "2026-12-06T14:15:50.850Z",
   "location": "Weymouth, MA (Mill Cove)",
   "source": "Open-Meteo, NOAA & foreriverbridge.com",
   "data": [
     {
       "date": "Today",
-      "temp": 59,
-      "tempLow": 42,
-      "condition": "🌧️",
-      "description": "Rain",
-      "humidity": 87,
-      "wind": "12 mph",
-      "uvIndex": 2,
-      "rainChance": 86,
-      "sunrise": "6:57 AM",
-      "sunset": "4:11 PM",
-      "rawDate": "2026-12-05",
-      "tides": {
-        "high": [
-          {
-            "time": "8:18 AM",
-            "height": "9.9"
-          },
-          {
-            "time": "8:55 PM",
-            "height": "8.9"
-          }
-        ],
-        "low": [
-          {
-            "time": "1:56 AM",
-            "height": "1.1"
-          },
-          {
-            "time": "2:39 PM",
-            "height": "0.4"
-          }
-        ]
-      },
-      "oceanTemp": 49,
-      "bridgeOpenings": [],
-      "isMoodDay": false
-    },
-    {
-      "date": "Sun, Dec 6",
-      "temp": 44,
-      "tempLow": 38,
+      "temp": 42,
+      "tempLow": 37,
       "condition": "⛅",
       "description": "Partly Cloudy",
-      "humidity": 82,
-      "wind": "12 mph",
+      "humidity": 79,
+      "wind": "11 mph",
       "uvIndex": 2,
-      "rainChance": 11,
+      "rainChance": 5,
       "sunrise": "6:57 AM",
       "sunset": "4:11 PM",
       "rawDate": "2026-12-06",
@@ -83,14 +44,14 @@
     },
     {
       "date": "Mon, Dec 7",
-      "temp": 59,
-      "tempLow": 40,
+      "temp": 65,
+      "tempLow": 34,
       "condition": "🌧️",
       "description": "Rain",
-      "humidity": 74,
-      "wind": "22 mph",
+      "humidity": 82,
+      "wind": "26 mph",
       "uvIndex": 2,
-      "rainChance": 98,
+      "rainChance": 100,
       "sunrise": "6:58 AM",
       "sunset": "4:11 PM",
       "rawDate": "2026-12-07",
@@ -123,13 +84,13 @@
     {
       "date": "Tue, Dec 8",
       "temp": 46,
-      "tempLow": 37,
+      "tempLow": 33,
       "condition": "⛅",
       "description": "Partly Cloudy",
-      "humidity": 50,
-      "wind": "8 mph",
+      "humidity": 59,
+      "wind": "12 mph",
       "uvIndex": 2,
-      "rainChance": 5,
+      "rainChance": 1,
       "sunrise": "6:59 AM",
       "sunset": "4:11 PM",
       "rawDate": "2026-12-08",
@@ -162,13 +123,13 @@
     {
       "date": "Wed, Dec 9",
       "temp": 48,
-      "tempLow": 38,
+      "tempLow": 37,
       "condition": "⛅",
       "description": "Partly Cloudy",
-      "humidity": 63,
-      "wind": "13 mph",
+      "humidity": 60,
+      "wind": "12 mph",
       "uvIndex": 2,
-      "rainChance": 3,
+      "rainChance": 0,
       "sunrise": "7:00 AM",
       "sunset": "4:11 PM",
       "rawDate": "2026-12-09",
@@ -200,14 +161,14 @@
     },
     {
       "date": "Thu, Dec 10",
-      "temp": 45,
-      "tempLow": 35,
+      "temp": 42,
+      "tempLow": 37,
       "condition": "🌦️",
       "description": "Drizzle",
-      "humidity": 67,
-      "wind": "10 mph",
-      "uvIndex": 2,
-      "rainChance": 35,
+      "humidity": 72,
+      "wind": "7 mph",
+      "uvIndex": 1,
+      "rainChance": 28,
       "sunrise": "7:01 AM",
       "sunset": "4:11 PM",
       "rawDate": "2026-12-10",
@@ -235,14 +196,14 @@
     },
     {
       "date": "Fri, Dec 11",
-      "temp": 46,
+      "temp": 44,
       "tempLow": 38,
-      "condition": "❄️",
-      "description": "Snow",
-      "humidity": 83,
-      "wind": "40 mph",
-      "uvIndex": 0,
-      "rainChance": 38,
+      "condition": "🌦️",
+      "description": "Drizzle",
+      "humidity": 76,
+      "wind": "11 mph",
+      "uvIndex": 1,
+      "rainChance": 45,
       "sunrise": "7:02 AM",
       "sunset": "4:11 PM",
       "rawDate": "2026-12-11",
@@ -265,6 +226,45 @@
           {
             "time": "6:52 PM",
             "height": "0.4"
+          }
+        ]
+      },
+      "oceanTemp": 47,
+      "bridgeOpenings": [],
+      "isMoodDay": false
+    },
+    {
+      "date": "Sat, Dec 12",
+      "temp": 46,
+      "tempLow": 36,
+      "condition": "☀️",
+      "description": "Clear",
+      "humidity": 60,
+      "wind": "12 mph",
+      "uvIndex": 2,
+      "rainChance": 30,
+      "sunrise": "7:03 AM",
+      "sunset": "4:11 PM",
+      "rawDate": "2026-12-12",
+      "tides": {
+        "high": [
+          {
+            "time": "1:07 AM",
+            "height": "8.5"
+          },
+          {
+            "time": "1:06 PM",
+            "height": "9.7"
+          }
+        ],
+        "low": [
+          {
+            "time": "6:56 AM",
+            "height": "1.5"
+          },
+          {
+            "time": "7:31 PM",
+            "height": "0.5"
           }
         ]
       },

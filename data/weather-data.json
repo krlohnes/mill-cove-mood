@@ -1,62 +1,15 @@
 {
-  "lastUpdated": "2026-12-23T12:03:56.411Z",
+  "lastUpdated": "2026-12-24T12:13:18.534Z",
   "location": "Weymouth, MA (Mill Cove)",
   "source": "Open-Meteo, NOAA & foreriverbridge.com",
   "data": [
     {
       "date": "Today",
-      "temp": 51,
-      "tempLow": 30,
-      "condition": "⛅",
-      "description": "Partly Cloudy",
-      "humidity": 79,
-      "wind": "11 mph",
-      "uvIndex": 1,
-      "rainChance": 5,
-      "sunrise": "7:10 AM",
-      "sunset": "4:15 PM",
-      "rawDate": "2026-12-23",
-      "tides": {
-        "high": [
-          {
-            "time": "9:47 AM",
-            "height": "11.5"
-          },
-          {
-            "time": "10:30 PM",
-            "height": "9.6"
-          }
-        ],
-        "low": [
-          {
-            "time": "3:35 AM",
-            "height": "0.1"
-          },
-          {
-            "time": "4:21 PM",
-            "height": "-1.3"
-          }
-        ]
-      },
-      "oceanTemp": 45,
-      "bridgeOpenings": [
-        {
-          "time": "9:15 AM",
-          "vessel": null,
-          "vesselType": null,
-          "direction": null,
-          "timestamp": "2026-12-23T14:15:00.000Z"
-        }
-      ],
-      "isMoodDay": false
-    },
-    {
-      "date": "Thu, Dec 24",
-      "temp": 62,
-      "tempLow": 50,
+      "temp": 61,
+      "tempLow": 53,
       "condition": "🌧️",
       "description": "Rain",
-      "humidity": 88,
+      "humidity": 87,
       "wind": "26 mph",
       "uvIndex": 0,
       "rainChance": 100,
@@ -89,9 +42,9 @@
       "bridgeOpenings": [
         {
           "time": "12:00 PM",
-          "vessel": null,
-          "vesselType": null,
-          "direction": null,
+          "vessel": "CB PACIFIC",
+          "vesselType": "Tanker (80)",
+          "direction": "outbound",
           "timestamp": "2026-12-24T17:00:00.000Z"
         }
       ],
@@ -99,13 +52,13 @@
     },
     {
       "date": "Fri, Dec 25",
-      "temp": 64,
-      "tempLow": 34,
-      "condition": "🌧️",
-      "description": "Rain Showers",
-      "humidity": 73,
-      "wind": "28 mph",
-      "uvIndex": 2,
+      "temp": 61,
+      "tempLow": 33,
+      "condition": "❄️",
+      "description": "Snow",
+      "humidity": 86,
+      "wind": "31 mph",
+      "uvIndex": 1,
       "rainChance": 100,
       "sunrise": "7:10 AM",
       "sunset": "4:16 PM",
@@ -128,18 +81,18 @@
           }
         ]
       },
-      "oceanTemp": 46,
+      "oceanTemp": 47,
       "bridgeOpenings": [],
       "isMoodDay": false
     },
     {
       "date": "Sat, Dec 26",
-      "temp": 46,
+      "temp": 45,
       "tempLow": 33,
       "condition": "⛅",
       "description": "Partly Cloudy",
-      "humidity": 54,
-      "wind": "15 mph",
+      "humidity": 52,
+      "wind": "14 mph",
       "uvIndex": 2,
       "rainChance": 0,
       "sunrise": "7:11 AM",
@@ -173,14 +126,14 @@
     },
     {
       "date": "Sun, Dec 27",
-      "temp": 48,
+      "temp": 50,
       "tempLow": 39,
-      "condition": "🌦️",
-      "description": "Drizzle",
-      "humidity": 69,
-      "wind": "10 mph",
+      "condition": "🌧️",
+      "description": "Rain",
+      "humidity": 80,
+      "wind": "11 mph",
       "uvIndex": 2,
-      "rainChance": 31,
+      "rainChance": 28,
       "sunrise": "7:11 AM",
       "sunset": "4:18 PM",
       "rawDate": "2026-12-27",
@@ -212,14 +165,14 @@
     },
     {
       "date": "Mon, Dec 28",
-      "temp": 45,
-      "tempLow": 33,
+      "temp": 53,
+      "tempLow": 31,
       "condition": "❄️",
       "description": "Snow",
-      "humidity": 92,
-      "wind": "31 mph",
+      "humidity": 81,
+      "wind": "27 mph",
       "uvIndex": 0,
-      "rainChance": 67,
+      "rainChance": 76,
       "sunrise": "7:11 AM",
       "sunset": "4:18 PM",
       "rawDate": "2026-12-28",
@@ -245,20 +198,20 @@
           }
         ]
       },
-      "oceanTemp": 46,
+      "oceanTemp": 45,
       "bridgeOpenings": [],
       "isMoodDay": false
     },
     {
       "date": "Tue, Dec 29",
-      "temp": 33,
-      "tempLow": 27,
-      "condition": "🌦️",
-      "description": "Drizzle",
-      "humidity": 81,
-      "wind": "22 mph",
+      "temp": 35,
+      "tempLow": 29,
+      "condition": "⛅",
+      "description": "Partly Cloudy",
+      "humidity": 60,
+      "wind": "18 mph",
       "uvIndex": 2,
-      "rainChance": 47,
+      "rainChance": 48,
       "sunrise": "7:11 AM",
       "sunset": "4:19 PM",
       "rawDate": "2026-12-29",
@@ -284,7 +237,46 @@
           }
         ]
       },
-      "oceanTemp": 45,
+      "oceanTemp": 44,
+      "bridgeOpenings": [],
+      "isMoodDay": false
+    },
+    {
+      "date": "Wed, Dec 30",
+      "temp": 32,
+      "tempLow": 26,
+      "condition": "❄️",
+      "description": "Snow",
+      "humidity": 65,
+      "wind": "19 mph",
+      "uvIndex": 1,
+      "rainChance": 12,
+      "sunrise": "7:12 AM",
+      "sunset": "4:20 PM",
+      "rawDate": "2026-12-30",
+      "tides": {
+        "high": [
+          {
+            "time": "4:00 AM",
+            "height": "9.8"
+          },
+          {
+            "time": "4:23 PM",
+            "height": "9.4"
+          }
+        ],
+        "low": [
+          {
+            "time": "10:08 AM",
+            "height": "0.5"
+          },
+          {
+            "time": "10:35 PM",
+            "height": "0.4"
+          }
+        ]
+      },
+      "oceanTemp": 43,
       "bridgeOpenings": [],
       "isMoodDay": false
     }

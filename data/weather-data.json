@@ -1,68 +1,18 @@
 {
-  "lastUpdated": "2027-01-01T13:28:36.380Z",
+  "lastUpdated": "2027-01-02T11:59:43.609Z",
   "location": "Weymouth, MA (Mill Cove)",
   "source": "Open-Meteo, NOAA & foreriverbridge.com",
   "data": [
     {
       "date": "Today",
-      "temp": 39,
+      "temp": 38,
       "tempLow": 28,
       "condition": "⛅",
       "description": "Partly Cloudy",
-      "humidity": 71,
-      "wind": "7 mph",
+      "humidity": 78,
+      "wind": "12 mph",
       "uvIndex": 2,
       "rainChance": 7,
-      "sunrise": "7:12 AM",
-      "sunset": "4:22 PM",
-      "rawDate": "2027-01-01",
-      "tides": {
-        "high": [
-          {
-            "time": "5:52 AM",
-            "height": "9.7"
-          },
-          {
-            "time": "6:27 PM",
-            "height": "8.6"
-          }
-        ],
-        "low": [
-          {
-            "time": "12:11 PM",
-            "height": "0.7"
-          }
-        ]
-      },
-      "oceanTemp": 44,
-      "bridgeOpenings": [
-        {
-          "time": "8:00 AM",
-          "vessel": "CURTIS REINAUER",
-          "vesselType": "Tug/Barge (56)",
-          "direction": "outbound",
-          "timestamp": "2027-01-01T13:00:00.000Z"
-        },
-        {
-          "time": "3:00 PM",
-          "vessel": null,
-          "vesselType": null,
-          "direction": "inbound",
-          "timestamp": "2027-01-01T20:00:00.000Z"
-        }
-      ],
-      "isMoodDay": false
-    },
-    {
-      "date": "Sat, Jan 2",
-      "temp": 40,
-      "tempLow": 32,
-      "condition": "🌦️",
-      "description": "Drizzle",
-      "humidity": 82,
-      "wind": "13 mph",
-      "uvIndex": 2,
-      "rainChance": 16,
       "sunrise": "7:12 AM",
       "sunset": "4:22 PM",
       "rawDate": "2027-01-02",
@@ -92,8 +42,8 @@
       "bridgeOpenings": [
         {
           "time": "9:00 AM",
-          "vessel": null,
-          "vesselType": null,
+          "vessel": "CAPE LOOKOUT",
+          "vesselType": "Tug/Barge (56)",
           "direction": "outbound",
           "timestamp": "2027-01-02T14:00:00.000Z"
         }
@@ -102,14 +52,14 @@
     },
     {
       "date": "Sun, Jan 3",
-      "temp": 39,
-      "tempLow": 32,
+      "temp": 35,
+      "tempLow": 31,
       "condition": "⛅",
       "description": "Partly Cloudy",
-      "humidity": 55,
+      "humidity": 76,
       "wind": "16 mph",
       "uvIndex": 2,
-      "rainChance": 3,
+      "rainChance": 2,
       "sunrise": "7:12 AM",
       "sunset": "4:23 PM",
       "rawDate": "2027-01-03",
@@ -141,12 +91,12 @@
     },
     {
       "date": "Mon, Jan 4",
-      "temp": 40,
-      "tempLow": 35,
-      "condition": "☀️",
-      "description": "Clear",
-      "humidity": 59,
-      "wind": "12 mph",
+      "temp": 41,
+      "tempLow": 36,
+      "condition": "⛅",
+      "description": "Partly Cloudy",
+      "humidity": 60,
+      "wind": "14 mph",
       "uvIndex": 2,
       "rainChance": 0,
       "sunrise": "7:12 AM",
@@ -180,12 +130,12 @@
     },
     {
       "date": "Tue, Jan 5",
-      "temp": 47,
-      "tempLow": 33,
-      "condition": "☀️",
-      "description": "Clear",
-      "humidity": 54,
-      "wind": "6 mph",
+      "temp": 41,
+      "tempLow": 35,
+      "condition": "⛅",
+      "description": "Partly Cloudy",
+      "humidity": 67,
+      "wind": "10 mph",
       "uvIndex": 2,
       "rainChance": 1,
       "sunrise": "7:12 AM",
@@ -219,14 +169,14 @@
     },
     {
       "date": "Wed, Jan 6",
-      "temp": 48,
-      "tempLow": 36,
+      "temp": 47,
+      "tempLow": 34,
       "condition": "⛅",
       "description": "Partly Cloudy",
-      "humidity": 66,
-      "wind": "10 mph",
+      "humidity": 53,
+      "wind": "4 mph",
       "uvIndex": 2,
-      "rainChance": 8,
+      "rainChance": 1,
       "sunrise": "7:12 AM",
       "sunset": "4:26 PM",
       "rawDate": "2027-01-06",
@@ -258,13 +208,13 @@
     },
     {
       "date": "Thu, Jan 7",
-      "temp": 50,
-      "tempLow": 42,
-      "condition": "🌦️",
-      "description": "Drizzle",
-      "humidity": 92,
-      "wind": "10 mph",
-      "uvIndex": 1,
+      "temp": 47,
+      "tempLow": 36,
+      "condition": "⛅",
+      "description": "Partly Cloudy",
+      "humidity": 56,
+      "wind": "4 mph",
+      "uvIndex": 2,
       "rainChance": 16,
       "sunrise": "7:12 AM",
       "sunset": "4:27 PM",
@@ -288,6 +238,41 @@
           {
             "time": "5:10 PM",
             "height": "0.2"
+          }
+        ]
+      },
+      "oceanTemp": 42,
+      "bridgeOpenings": [],
+      "isMoodDay": false
+    },
+    {
+      "date": "Fri, Jan 8",
+      "temp": 43,
+      "tempLow": 38,
+      "condition": "🌦️",
+      "description": "Drizzle",
+      "humidity": 82,
+      "wind": "5 mph",
+      "uvIndex": 1,
+      "rainChance": 16,
+      "sunrise": "7:12 AM",
+      "sunset": "4:28 PM",
+      "rawDate": "2027-01-08",
+      "tides": {
+        "high": [
+          {
+            "time": "11:23 AM",
+            "height": "9.9"
+          }
+        ],
+        "low": [
+          {
+            "time": "5:10 AM",
+            "height": "1.1"
+          },
+          {
+            "time": "5:47 PM",
+            "height": "0.1"
           }
         ]
       },
